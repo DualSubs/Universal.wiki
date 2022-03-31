@@ -4,6 +4,9 @@
 3. 右侧**通用**中填写必要的信息
 4. 右侧**证书**中导入MitM用的证书(通常为*.p12)格式
 5. 保存证书
+
+***
+
 # 连接到Apple TV
 ## 无线连接
 [使用 Wi-Fi 或以太网准备 Apple TV HD 或 Apple TV 4K](https://support.apple.com/zh-cn/guide/apple-configurator-2/cada1ba9dab1/mac)
@@ -13,6 +16,9 @@
 4. 输入 Apple TV 屏幕上显示的六位个人身份号码 (PIN)。
 ## 有线链接
 [使用 Apple Configurator 通过 USB 连接 Apple TV](https://support.apple.com/zh-cn/HT202577)
+
+***
+
 # 将配置文件安装到Apple TV
 ## 通过Apple Configurator安装
 1. Apple Configurator主界面中双击Apple TV图片打开详情页面
@@ -21,4 +27,9 @@
 1. tvOS设置 -> **通用** -> **隐私**
 2. 将选择移至**共享Apple TV分析**上，单击遥控器的`播放`按钮
 3. 在出现的**描述文件**页面
+
+***
+
 # 在Apple TV上信任描述文件
+1. tvOS设置 -> **通用** -> **关于** -> **证书信任设置**
+2. 单击对应的描述文件，将状态变更为`可信`
