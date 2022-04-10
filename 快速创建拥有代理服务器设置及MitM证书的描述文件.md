@@ -1,5 +1,5 @@
 # 使用流程
-1. 首先下载描述文件模板：[Proxy & MitM for tvOS.mobileconfig](./mobileconfig/Proxy%20%26%20MitM%20for%20tvOS.mobileconfig?raw=true)
+1. 首先下载描述文件模板：[Proxy & MitM for tvOS.mobileconfig](https://github.com/DualSubs/DualSubs/blob/main/mobileconfig/Proxy%20%26%20MitM%20for%20tvOS.mobileconfig?raw=true)
 2. 用VS Code（推荐）或其他文本编辑器打开此配置文件模板
 3. 将`<string>替换为您的证书的密码</string>`中的`替换为您的证书的密码`文字部分替换为您的证书密码
   * 此密码对应Quantumult X配置文件中的`passphrase`内容
