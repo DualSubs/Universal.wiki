@@ -13,6 +13,7 @@
 6. 将`<string>替换为您的代理服务器IP地址</string>`中的`替换为您的代理服务器IP地址`文字部分替换为您的代理服务器IP地址
 > * 此IP地址通常对应您运行Shadowrocket, Loon, Quantumult X, Surge, Stash的设备IP地址
 7. 将`<string>替换为您的代理服务器HTTP代理端口</string>`中的`替换为您的代理服务器HTTP代理端口`文字部分替换为您的代理服务器HTTP代理端口
+> * 此端口对应Loon`仪表`-`网络共享`-`HTTP代理端口`
 > * 此端口对应Quantumult X`设置`-`更多设置`-`VPN`-`HTTP代理服务器`时提示或修改的端口
 > * 此端口对应Surge`更多设置`-`HTTP代理服务端口`
 > * 此端口对应Stash`设置`-`网络设置`-`允许局域网访问`下方小字提示的端口
