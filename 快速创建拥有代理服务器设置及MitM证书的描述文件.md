@@ -1,16 +1,19 @@
 # 使用流程
-1. 首先下载描述文件模板：[Proxy & MitM for tvOS.mobileconfig](https://github.com/DualSubs/DualSubs/blob/main/mobileconfig/Proxy%20%26%20MitM%20for%20tvOS.mobileconfig?raw=true)
+1. 首先下载描述文件模板
+> * *.crt证书请使用此模版: [Proxy & crt MitM for tvOS.mobileconfig](https://github.com/DualSubs/DualSubs/blob/main/mobileconfig/Proxy%20%26%20crt%20MitM%20for%20tvOS.mobileconfig?raw=true)
+> * *.p12证书请使用此模版: [Proxy & p12 MitM for tvOS.mobileconfig](https://github.com/DualSubs/DualSubs/blob/main/mobileconfig/Proxy%20%26%20p12%20MitM%20for%20tvOS.mobileconfig?raw=true)
 2. 用VS Code（推荐）或其他文本编辑器打开此配置文件模板
-3. 将`<string>替换为您的证书的密码</string>`中的`替换为您的证书的密码`文字部分替换为您的证书密码
+3. (仅限*.p12证书) 将`<string>替换为您的证书的密码</string>`中的`替换为您的证书的密码`文字部分替换为您的证书密码
 > * 此密码对应Loon配置文件中`ca-passphrase`的内容
 > * 此密码对应Quantumult X配置文件中`passphrase`的内容
 > * 此密码对应Surge配置文件中`ca-passphrase`的内容
 > * 此密码对应Stash配置文件中`ca-passphrase`的内容
 4. 将`<data>替换为您的证书的内容</data>`中的`替换为您的证书的内容`文字部分替换为您的证书的内容（不要删除文本上下的换行！！！）
-> * 此内容对应Loon配置文件中`ca-p12`的内容
-> * 此内容对应Quantumult X配置文件中`p12`的内容
-> * 此内容对应Surge配置文件中`ca-p12`的内容
-> * 此内容对应Stash配置文件中`ca`的内容
+> * (仅限*.p12证书)此内容对应Loon配置文件中`ca-p12`的内容
+> * (仅限*.p12证书)此内容对应Quantumult X配置文件中`p12`的内容
+> * (仅限*.p12证书)此内容对应Surge配置文件中`ca-p12`的内容
+> * (仅限*.p12证书)此内容对应Stash配置文件中`ca`的内容
+> * 其余*.cer *.crt证书为文本模式下打开的文本内容，证书文本通常为`MII`开头，`==`结尾
 5. 将`<string>替换为您的WiFi网络的密码</string>`中的`替换为您的WiFi网络的密码`文字部分替换为您的WiFi网络的密码
 6. 将`<string>替换为您的代理服务器IP地址</string>`中的`替换为您的代理服务器IP地址`文字部分替换为您的代理服务器IP地址
 > * 此IP地址通常对应您运行Shadowrocket, Loon, Quantumult X, Surge, Stash的设备IP地址
