@@ -3,26 +3,11 @@
      * 注：听译字幕以单词为单位分割，不支持双语
 
 ## 功能列表
-  1. 官方播放器内提供自定义字幕选项
-     * 对于不兼容的播放器，提供了一个字幕选项，用来强制替换字幕为指定字幕类型。
-  2. 自定义启用的第三方字幕种类
-  3. 双语官方字幕
-  4. 双语翻译字幕
-     1. Google翻译
-     2. [Google Cloud Translate API](https://cloud.google.com/translate)
-     3. Azure/Azure.cn Translator
-        1. [国际版](https://azure.microsoft.com/zh-cn/services/cognitive-services/translator/)
-        2. [中国版](https://www.azure.cn)
-     4. [DeepL Free/Pro](https://www.deepl.com/pro-api)
-  5. 双语外挂字幕
-  6. 中文，英文，西班牙文自动回退
-     * `中文（自动）`回退顺序为`中文（简体）`-`中文（繁體）`-`中文（香港）/粤语（廣東話）`
-     * `英文（自动）`回退顺序为`English (US) [CC]`-`English (US)`-`English (UK)`
-     * `西班牙文（自动）`回退顺序为`Español (Latinoamérica) [CC]`-`Español (Latinoamérica)`-`Español (España) [CC]`-`Español (España)`
-  7. 自定义字幕匹配时间戳容差值
-  8. 自定义外挂字幕时间戳偏移量
-  9. 翻译字幕模式支持`逐段翻译`（默认）和`逐行翻译`
-     * `逐段翻译`对于大分段的字幕文件的平台（如：HBO Max）响应更快，翻译效果更好，利于限制使用频率的翻译API。
+  1. 支持`Web端`的`播放器`全翻译语言选项解锁及双语言
+  2. 支持`Web端`和`移动端`有字幕视频的`自动翻译`(不支持`自动生成`的听译字幕)
+    * 当选择任意语言`普通字幕`时，双语字幕`首选语言`均为BoxJs中设置的`首选语言`且为翻译字幕（暂未做官方字幕查询）
+    * 当选择`自动翻译`中的`翻译字幕`时，双语字幕分别为`原语言`及`目标语言`
+  * 注：本插件不适用于`tvOS`上的YouTube app（无法MitM`tvOS`上的`www.youtube.com`）
 
 ## 使用说明
 ### 配置方法
@@ -57,16 +42,11 @@
     5. (可选)在`DualSubs: Advanced Options`中配置高级设置
 
 ## 安装链接
-### 🍿️ DualSubs for YouTube
-  * 支持`Web端`的`播放器`全翻译语言选项解锁及双语言
-  * 支持`Web端`和`移动端`有字幕视频的`自动翻译`(不支持`自动生成`的听译字幕)
-    * 当选择任意语言`普通字幕`时，双语字幕`首选语言`均为BoxJs中设置的`首选语言`且为翻译字幕（暂未做官方字幕查询）
-    * 当选择`自动翻译`中的`翻译字幕`时，双语字幕分别为`原语言`及`目标语言`
-  * 注：本插件不适用于`tvOS`上的YouTube app（无法MitM`tvOS`上的`www.youtube.com`）
-  * Loon: [DualSubs.YouTube.plugin](./plugin/DualSubs.YouTube.plugin?raw=true "🍿️ DualSubs for YouTube")
-  * Quantumult X: [DualSubs.YouTube.qxrewrite](./qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿️ DualSubs for YouTube")
-  * Surge (Shadowrocket): [DualSubs.YouTube.sgmodule](./sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿️ DualSubs for YouTube")
-  * Stash: [DualSubs.YouTube.stoverride](./stoverride/DualSubs.YouTube.stoverride?raw=true "🍿️ DualSubs for YouTube")
+### 🍿️ DualSubs for ▶️ YouTube
+  * Loon: [DualSubs.YouTube.plugin](./plugin/DualSubs.YouTube.plugin?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Quantumult X: [DualSubs.YouTube.qxrewrite](./qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Surge (Shadowrocket): [DualSubs.YouTube.sgmodule](./sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Stash: [DualSubs.YouTube.stoverride](./stoverride/DualSubs.YouTube.stoverride?raw=true "🍿️ DualSubs for ▶️ YouTube")
 
 ## 更新日志
   * 
