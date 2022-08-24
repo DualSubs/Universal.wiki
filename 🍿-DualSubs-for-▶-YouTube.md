@@ -19,34 +19,27 @@
       * 不兼容[^4]平台的替换语言选项为`Google翻译`
   * 方法2: 配合`BoxJs`及订阅使用
     1. 安装`BoxJs`插件并更新引用资源或脚本:
-       * Loon: [boxjs.rewrite.loon.plugin](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.loon.plugin "BoxJs")
-       * Quantumult X: [boxjs.rewrite.quanx.conf](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.quanx.conf "BoxJs")
-       * Surge (Shadowrocket): [boxjs.rewrite.surge.sgmodule](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.surge.sgmodule "BoxJs")
-       * Stash: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "BoxJs")
-    2. 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`添加本项目订阅:
-       * [DualSubs.box.json](./box/DualSubs.box.json?raw=true "🍿️ DualSubs")
-
-### 配置说明
-  * 配合`BoxJs`及订阅使用
-    1. 浏览器访问[BoxJs.com](http://boxjs.com)
-    2. 在[`应用`](http://boxjs.com/#/app)页面点开`DualSubs`折叠
-    3. 根据需要配置每个流媒体平台的设置
-       1. `字幕类型`为多选框，多选保存后，对应APP中的`字幕`选项也会增加对应的字幕选项
-       2. `首选语言`为主语言，对应第一行字幕语言
-       3. `次选语言`为副语言，对应第二行字幕语言
-       4. 需在`字幕类型`中勾选`外部字幕`,`外部字幕文件URL`中填写的字幕文件才会生效（需要为绝对路径，支持WebVTT, SRT）
-       5. `外部字幕偏移量`为内置字幕时间轴矫正功能，时间单位为毫秒，正负整数，可以用来省略第三方字幕转换器
-       6. `播放记录缓存数量`提供设置数量的复数缓存空间，当你的设备同时为局域网内多个设备提供流媒体平台字幕增强功能时，保证字幕数据不会错乱，同时对于`Disney+`这种自带长期缓存的流媒体平台，提供更好的兼容性
-       7. `时间戳公差`为`官方字幕`或`外部字幕`匹配时，每句字幕匹配时的时间容差，因同平台同视频不同语言字幕往往交付不同翻译人员进行翻译，相同台词的时间戳可能有0.5秒-1.5秒乃至更多的误差，或者一句台词对应另外一种语言多句台词的情况，`时间戳公差`值会将此误差范围的台词视为同一句台词进行合并，且支持一句台词对多句台词合并
-    4. (可选)在`DualSubs: Verify`中配置第三方API验证信息
-    5. (可选)在`DualSubs: Advanced Options`中配置高级设置
+       * 安装方法及下载链接详见: [🧰BoxJs](./🧰BoxJs)
+    2. 在`BoxJs`的配置面板中进行个性化设置:
+      1. 浏览器访问[BoxJs.com](http://boxjs.com)
+      2. 在[`应用`](http://boxjs.com/#/app)页面点开`DualSubs`折叠
+      3. 根据需要配置每个流媒体平台的设置
 
 ## 安装链接
-### 🍿️ DualSubs for ▶️ YouTube
-  * Loon: [DualSubs.YouTube.plugin](../blob/main/plugin/DualSubs.YouTube.plugin?raw=true "🍿️ DualSubs for ▶️ YouTube")
-  * Quantumult X: [DualSubs.YouTube.qxrewrite](../blob/main/qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿️ DualSubs for ▶️ YouTube")
-  * Surge (Shadowrocket): [DualSubs.YouTube.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿️ DualSubs for ▶️ YouTube")
-  * Stash: [DualSubs.YouTube.stoverride](../blob/main/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿️ DualSubs for ▶️ YouTube")
+### 🆕V0.5版
+  * 因v0.5版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
+  * 本模块不含YouTube平台支持，如需要请单独下载
+  * Loon:
+    * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs/main/plugin/DualSubs.YouTube.plugin "🍿 DualSubs for ▶ YouTube") 
+    * `插件`链接: [DualSubs.YouTube.plugin](../blob/main/plugin/DualSubs.YouTube.plugin?raw=true "🍿 DualSubs for ▶ YouTube")
+  * Quantumult X:
+    * 🆕点击一键安装: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs for ▶ YouTube")
+    * `重写`链接: [DualSubs.YouTube.qxrewrite](../blob/main/qxrewrite/DualSubs.qxrewrite?raw=true "🍿 DualSubs for ▶ YouTube")
+  * Surge(Shadowrocket):
+    * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs/main/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs for ▶ YouTube")
+    * `模块`链接: [DualSubs.YouTube.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube")
+  * Stash:
+    * `覆写`链接: [DualSubs.YouTube.stoverride](../blob/main/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿 DualSubs for ▶ YouTube")
 
 ## 更新日志
   * 
