@@ -43,10 +43,10 @@
 
 ## 安装链接
 ### 🍿️ DualSubs for ▶️ YouTube
-  * Loon: [DualSubs.YouTube.plugin](./plugin/DualSubs.YouTube.plugin?raw=true "🍿️ DualSubs for ▶️ YouTube")
-  * Quantumult X: [DualSubs.YouTube.qxrewrite](./qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿️ DualSubs for ▶️ YouTube")
-  * Surge (Shadowrocket): [DualSubs.YouTube.sgmodule](./sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿️ DualSubs for ▶️ YouTube")
-  * Stash: [DualSubs.YouTube.stoverride](./stoverride/DualSubs.YouTube.stoverride?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Loon: [DualSubs.YouTube.plugin](../blob/main/plugin/DualSubs.YouTube.plugin?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Quantumult X: [DualSubs.YouTube.qxrewrite](../blob/main/qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Surge (Shadowrocket): [DualSubs.YouTube.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿️ DualSubs for ▶️ YouTube")
+  * Stash: [DualSubs.YouTube.stoverride](../blob/main/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿️ DualSubs for ▶️ YouTube")
 
 ## 更新日志
   * 
