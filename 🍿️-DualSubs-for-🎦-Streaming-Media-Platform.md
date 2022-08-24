@@ -57,9 +57,9 @@
 
 ## 安装链接
 ### 🍿️ DualSubs for Streaming Media Platform
-  * 因v0.7版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](https://github.com/DualSubs/DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
+  * 因v0.7版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * 本模块不含YouTube平台支持，如需要请单独下载
-  * Loon: [DualSubs.plugin](./plugin/DualSubs.plugin?raw=true "🍿️ DualSubs for Streaming Media Platform")
-  * Quantumult X: [DualSubs.qxrewrite](./qxrewrite/DualSubs.qxrewrite?raw=true "🍿️ DualSubs for Streaming Media Platform")
-  * Surge (Shadowrocket): [DualSubs.sgmodule](./sgmodule/DualSubs.sgmodule?raw=true "🍿️ DualSubs for Streaming Media Platform")
-  * Stash: [DualSubs.stoverride](./stoverride/DualSubs.stoverride?raw=true "🍿️ DualSubs for Streaming Media Platform")
+  * Loon: [DualSubs.plugin](../blob/main/plugin/DualSubs.plugin?raw=true "🍿️ DualSubs for Streaming Media Platform")
+  * Quantumult X: [DualSubs.qxrewrite](../blob/main/qxrewrite/DualSubs.qxrewrite?raw=true "🍿️ DualSubs for Streaming Media Platform")
+  * Surge (Shadowrocket): [DualSubs.sgmodule](../blob/main/sgmodule/DualSubs.sgmodule?raw=true "🍿️ DualSubs for Streaming Media Platform")
+  * Stash: [DualSubs.stoverride](../blob/main/stoverride/DualSubs.stoverride?raw=true "🍿️ DualSubs for Streaming Media Platform")
