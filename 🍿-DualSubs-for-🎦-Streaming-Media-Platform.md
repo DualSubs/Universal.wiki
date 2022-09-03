@@ -35,7 +35,7 @@
       * 不兼容[^4]平台的替换语言选项为`Google翻译`
   * 方法2: 配合`BoxJs`及订阅使用
     1. 安装`BoxJs`插件并更新引用资源或脚本:
-       * 安装方法及下载链接详见: [🧰BoxJs](./🧰BoxJs)
+       * 安装方法及下载链接详见: [🧰 BoxJs](./🧰-BoxJs)
     2. 在`BoxJs`的配置面板中进行个性化设置:
       1. 浏览器访问[BoxJs.com](http://boxjs.com)
       2. 在[`应用`](http://boxjs.com/#/app)页面点开`DualSubs`折叠
