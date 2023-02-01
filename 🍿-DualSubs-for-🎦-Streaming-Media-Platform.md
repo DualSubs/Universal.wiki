@@ -54,6 +54,7 @@
 ### 🆕V0.7版
   * 因v0.7版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs for ▶ YouTube`](./wiki/🍿-DualSubs-for-▶-YouTube)
+  * 本模块不包含Netflix平台支持，如需要请单独下载[`🍿 DualSubs for 🇳 Netflix`](./wiki/🍿-DualSubs-for-🇳-Netflix)
   * Loon:
     * 🆕点击一键安装: [DualSubs.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs/main/plugin/DualSubs.plugin "🍿 DualSubs for 🎦 Streaming Media Platform") 
     * `插件`链接: [DualSubs.plugin](../blob/main/plugin/DualSubs.plugin?raw=true "🍿 DualSubs for 🎦 Streaming Media Platform")
