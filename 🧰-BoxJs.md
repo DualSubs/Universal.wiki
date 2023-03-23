@@ -18,9 +18,9 @@
    * `覆写`链接: [boxjs.rewrite.stash.stoverride](https://github.com/chavyleung/scripts/raw/master/box/rewrite/boxjs.rewrite.stash.stoverride "BoxJs")
 
 # 订阅链接
-  * 方法一: 🆕点击一键订阅(推荐，安装BoxJs后点击)
+  * 方法一: 🆕点击一键订阅(推荐，安装`BoxJs`后点击导入)
     * [🍿️ DualSubs](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FDualSubs%2FDualSubs%2Fblob%2Fmain%2Fbox%2FDualSubs.boxjs.json%3Fraw%3Dtrue "🍿️ 
  DualSubs")
-  * 方法二: 复制粘贴导入(传统，安装BoxJs后导入)
+  * 方法二: 复制粘贴导入(传统，安装`BoxJs`后复制导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
     * [DualSubs.boxjs.json](../blob/main/box/DualSubs.boxjs.json?raw=true "🍿️ DualSubs")
