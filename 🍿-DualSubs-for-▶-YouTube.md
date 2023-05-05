@@ -1,1 +1,1 @@
-本页面已移动至：[🍿 DualSubs for ▶ YouTube](../../DualSubs-YouTube/wiki/🍿-DualSubs-for-▶-YouTube)
+本页面已移动至：[🍿 DualSubs: ▶ YouTube](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube)
