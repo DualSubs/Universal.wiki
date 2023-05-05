@@ -1,1 +1,1 @@
-本页面已移动至：[🍿 DualSubs for 🇳 Netflix](../../DualSubs-Netflix/wiki/🍿-DualSubs-for-🇳-Netflix)
+本页面已移动至：[🍿 DualSubs: 🇳 Netflix](../../DualSubs-Netflix/wiki/🍿-DualSubs:-🇳-Netflix)
