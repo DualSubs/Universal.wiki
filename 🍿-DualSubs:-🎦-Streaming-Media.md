@@ -53,7 +53,7 @@
 ## 安装链接
 ### 🆕V0.7版
   * 因v0.7版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
-  * 本模块不包含TV & Fitness平台支持，如需要请单独下载[`🍿️ DualSubs: TV & Fitness`]()
+  * 本模块不包含TV & Fitness平台支持，如需要请单独下载`🍿️ DualSubs: TV & Fitness`
   * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs: ▶ YouTube`](./wiki/🍿-DualSubs-for-▶-YouTube)
   * 本模块不包含Netflix平台支持，如需要请单独下载[`🍿 DualSubs: 🇳 Netflix`](./wiki/🍿-DualSubs-for-🇳-Netflix)
   * `🍿 DualSubs: 🎦 Streaming Media`
