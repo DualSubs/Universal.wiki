@@ -53,18 +53,32 @@
 ## 安装链接
 ### 🆕V0.7版
   * 因v0.7版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
-  * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs for ▶ YouTube`](./wiki/🍿-DualSubs-for-▶-YouTube)
-  * 本模块不包含Netflix平台支持，如需要请单独下载[`🍿 DualSubs for 🇳 Netflix`](./wiki/🍿-DualSubs-for-🇳-Netflix)
-  * Loon:
-    * 🆕点击一键安装: [DualSubs.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs/main/plugin/DualSubs.plugin "🍿 DualSubs for 🎦 Streaming Media Platform") 
-    * `插件`链接: [DualSubs.plugin](../blob/main/plugin/DualSubs.plugin?raw=true "🍿 DualSubs for 🎦 Streaming Media Platform")
-  * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs%2Fmain%2Fqxrewrite%2FDualSubs.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%EF%BF%BD%EF%BF%BD%20Streaming%20Media%20Platform%22%5D%7D "🍿 DualSubs for 🎦 Streaming Media Platform")
-    * `重写`链接: [DualSubs.qxrewrite](../blob/main/qxrewrite/DualSubs.qxrewrite?raw=true "🍿 DualSubs for 🎦 Streaming Media Platform")
-  * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [DualSubs.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs/main/sgmodule/DualSubs.sgmodule "🍿 DualSubs for 🎦 Streaming Media Platform")
-    * `模块`链接: [DualSubs.sgmodule](../blob/main/sgmodule/DualSubs.sgmodule?raw=true "🍿 DualSubs for 🎦 Streaming Media Platform")
-  * Stash:
-    * `覆写`链接: [DualSubs.stoverride](../blob/main/stoverride/DualSubs.stoverride?raw=true "🍿 DualSubs for 🎦 Streaming Media Platform")
+  * 本模块不包含TV & Fitness平台支持，如需要请单独下载[`🍿️ DualSubs: TV & Fitness`]()
+  * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs: ▶ YouTube`](./wiki/🍿-DualSubs-for-▶-YouTube)
+  * 本模块不包含Netflix平台支持，如需要请单独下载[`🍿 DualSubs: 🇳 Netflix`](./wiki/🍿-DualSubs-for-🇳-Netflix)
+  * `🍿 DualSubs: 🎦 Streaming Media`
+    * Loon:
+      * 🆕点击一键安装: [DualSubs.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/DualSubs/DualSubs/raw/main/plugin/DualSubs.plugin "🍿 DualSubs: 🎦 Streaming Media") 
+      * `插件`链接: [DualSubs.plugin](../raw/main/plugin/DualSubs.plugin "🍿 DualSubs: 🎦 Streaming Media")
+    * Quantumult X:
+      * 🆕点击一键安装: [DualSubs.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FDualSubs%2FDualSubs%2Fraw%2Fmain%2Fqxrewrite%2FDualSubs.qxrewrite%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%3A%20%EF%BF%BD%EF%BF%BD%20Streaming%20Media%22%5D%7D "🍿 DualSubs: 🎦 Streaming Media")
+      * `重写`链接: [DualSubs.qxrewrite](../raw/main/qxrewrite/DualSubs.qxrewrite "🍿 DualSubs: 🎦 Streaming Media")
+    * Surge(Shadowrocket):
+      * 🆕点击一键安装(Shadowrocket): [DualSubs.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/DualSubs/raw/main/sgmodule/DualSubs.sgmodule "🍿 DualSubs: 🎦 Streaming Media")
+      * `模块`链接: [DualSubs.sgmodule](../raw/main/sgmodule/DualSubs.sgmodule "🍿 DualSubs: 🎦 Streaming Media")
+    * Stash:
+      * `覆写`链接: [DualSubs.stoverride](../raw/main/stoverride/DualSubs.stoverride "🍿 DualSubs: 🎦 Streaming Media")
+  * `🍿️ DualSubs: TV & Fitness`
+    * Loon:
+      * 🆕点击一键安装: [DualSubs.Apple.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/DualSubs/DualSubs/raw/main/plugin/DualSubs.Apple.plugin "🍿 DualSubs: TV & Fitness") 
+      * `插件`链接: [DualSubs.Apple.plugin](../raw/main/plugin/DualSubs.Apple.plugin "🍿 DualSubs: TV & Fitness")
+    * Quantumult X:
+      * 🆕点击一键安装: [DualSubs.Apple.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FDualSubs%2FDualSubs%2Fraw%2Fmain%2Fqxrewrite%2FDualSubs.Apple.qxrewrite%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%3A%20%EF%BF%BD%EF%BF%BD%20Apple%22%5D%7D "🍿 DualSubs: TV & Fitness")
+      * `重写`链接: [DualSubs.Apple.qxrewrite](../raw/main/qxrewrite/DualSubs.qxrewrite "🍿 DualSubs: TV & Fitness")
+    * Surge(Shadowrocket):
+      * 🆕点击一键安装(Shadowrocket): [DualSubs.Apple.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/DualSubs/raw/main/sgmodule/DualSubs.Apple.sgmodule "🍿 DualSubs: TV & Fitness")
+      * `模块`链接: [DualSubs.Apple.sgmodule](../raw/main/sgmodule/DualSubs.Apple.sgmodule "🍿 DualSubs: TV & Fitness")
+    * Stash:
+      * `覆写`链接: [DualSubs.Apple.stoverride](../raw/main/stoverride/DualSubs.Apple.stoverride "🍿 DualSubs: TV & Fitness")
 
 ## 更新日志
