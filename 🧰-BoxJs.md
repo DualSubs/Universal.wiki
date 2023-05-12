@@ -26,4 +26,4 @@
   * 方法二: 复制粘贴导入(传统，安装`BoxJs`后复制导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
     * 完整版: [DualSubs.boxjs.json](../../BoxJs/raw/main/DualSubs.boxjs.json "🍿️ DualSubs")
-    * 仅YouTube: [DualSubs.boxjs.json](../../BoxJs/raw/main/DualSubs.YouTube.boxjs.json "🍿️ DualSubs: ▶ YouTube")
+    * 仅YouTube: [DualSubs.YouTube.boxjs.json](../../BoxJs/raw/main/DualSubs.YouTube.boxjs.json "🍿️ DualSubs: ▶ YouTube")
