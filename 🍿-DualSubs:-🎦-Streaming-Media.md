@@ -51,7 +51,10 @@
       5. (可选)在`DualSubs: Advanced Options`中配置高级设置
 
 ## 安装链接
-### 🆕V0.7版
+### 🆕V0.8版
+  * 已由`🍿 DualSubs: 🎦 Universal`代替
+    * 详见: [🍿 DualSubs: 🎦 Universal](./🍿-DualSubs:-🎦-Universal)
+### V0.7版
   * 因v0.7版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * 本模块不包含TV & Fitness平台支持，如需要请单独下载`🍿️ DualSubs: TV & Fitness`
   * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs: ▶ YouTube`](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube)
