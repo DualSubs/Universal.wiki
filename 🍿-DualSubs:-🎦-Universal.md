@@ -68,5 +68,8 @@
       * `模块`链接: [DualSubs.Universal.sgmodule](../raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
     * Stash:
       * `覆写`链接: [DualSubs.Universal.stoverride](../raw/main/modules/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
+### V0.7版
+  * 已替代`🍿 DualSubs: 🎦 Streaming Media`
+    * 详见: [🍿 DualSubs: 🎦 Streaming Media](./🍿-DualSubs:-🎦-Streaming-Media)
 
 ## 更新日志
