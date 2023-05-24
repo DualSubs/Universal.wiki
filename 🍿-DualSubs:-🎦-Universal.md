@@ -53,7 +53,7 @@
 ## 安装链接
 ### 🆕V0.8版
   * 因v0.8版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
-  * 因iOS16.4起MitM升级，TV & Fitness平台，需要配合[` iRingo: 📺 TV app`](https://github.com/VirgilClyne/iRingo/wiki/📺-TV)恢复支持
+  * 因iOS16.4起`MitM`政策变更，TV及Fitness平台，需要配合[` iRingo: 📺 TV app`](https://github.com/VirgilClyne/iRingo/wiki/📺-TV)恢复支持
   * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs: ▶ YouTube`](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube)
   * 本模块不包含Netflix平台支持，如需要请单独下载[`🍿 DualSubs: 🇳 Netflix`](../../Netflix/wiki/🍿-DualSubs:-🇳-Netflix)
   * `🍿 DualSubs: 🎦 Universal`
