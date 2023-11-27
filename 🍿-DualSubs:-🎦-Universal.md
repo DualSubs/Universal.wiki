@@ -61,7 +61,7 @@
       * 🆕点击一键安装: [DualSubs.Universal.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.plugin "🍿 DualSubs: 🎦 Universal") 
       * `插件`链接: [DualSubs.Universal.plugin](../raw/main/modules/DualSubs.Universal.plugin "🍿 DualSubs: 🎦 Universal")
     * Quantumult X:
-      * 🆕点击一键安装: [DualSubs.Universal.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FDualSubs%2FUniversal%2Fraw%2Fmain%2Fmodules%2FDualSubs.Universal.snippet%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%3A%20%EF%BF%BD%EF%BF%BD%20Universal%22%5D%7D "🍿 DualSubs: 🎦 Universal")
+      * 🆕点击一键安装: [DualSubs.Universal.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FDualSubs%2FUniversal%2Fraw%2Fmain%2Fmodules%2FDualSubs.Universal.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%8E%A6%20Universal%22%5D%7D "🍿 DualSubs: 🎦 Universal")
       * `重写`链接: [DualSubs.Universal.snippet](../raw/main/modules/DualSubs.Universal.snippet "🍿 DualSubs: 🎦 Universal")
     * Surge(Shadowrocket):
       * 🆕点击一键安装(Shadowrocket): [DualSubs.Universal.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
