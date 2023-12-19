@@ -11,7 +11,7 @@
   4. 双语翻译字幕
      1. Google翻译
      2. [Google Cloud Translate API](https://cloud.google.com/translate)
-     3. Azure/Azure.cn Translator
+     3. Microsoft Translator
         1. [国际版](https://azure.microsoft.com/zh-cn/services/cognitive-services/translator/)
         2. [中国版](https://www.azure.cn)
      4. [DeepL Free/Pro](https://www.deepl.com/pro-api)
