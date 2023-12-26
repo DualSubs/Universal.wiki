@@ -73,13 +73,24 @@
     * 详见: [🍿 DualSubs: 🎦 Streaming Media](./🍿-DualSubs:-🎦-Streaming-Media)
 
 ## 更新日志
+  * V1.1.x
+    * 增加 Spotify 歌词翻译功能
+  * V0.9.x ~ V1.0.x
+    * 增加 文件格式判断功能
+    * 增加 Google Translate V3 翻译接口
+    * 增加 Microsoft Translate 翻译接口
+    * 更改 URL Query
+    * 重构 字幕选项写入功能
+    * 修复 播放器内字幕选项
+    * 更新 EXTM3U 解析器
+    * 更新 WebVTT 解析器
   * V0.8.x
+    * 同步新的环境架构
     * 分离翻译器（翻译字幕脚本）与合成器（合成字幕脚本）
     * 增加 Google 翻译接口
     * 增加 Azure 美国政府版 翻译接口
-    * 同步新的环境架构
     * 简化 BoxJs 设置面板
-    * 重构官方字幕缓存架构
+    * 重构 官方字幕缓存架构
     * 修复 DeepL 翻译接口
     * 更新 EXTM3U 解析器
     * 更新 WebVTT 解析器
