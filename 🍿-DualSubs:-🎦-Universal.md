@@ -73,7 +73,7 @@
       * 🆕点击一键安装(Shadowrocket): [DualSubs.Universal.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
       * `模块`链接: [DualSubs.Universal.sgmodule](../raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
     * Stash:
-      * 🆕点击一键安装: [DualSubs.Universal.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/plugin/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
+      * 🆕点击一键安装: [DualSubs.Universal.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/modules/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
       * `覆写`链接: [DualSubs.Universal.stoverride](../raw/main/modules/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
 ### V0.7版
   * 已替代`🍿 DualSubs: 🎦 Streaming Media`
