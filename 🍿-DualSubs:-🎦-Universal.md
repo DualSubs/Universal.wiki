@@ -9,12 +9,18 @@
   2. 自定义启用的第三方字幕种类
   3. 双语官方字幕
   4. 双语翻译字幕
-     1. Google翻译
+     1. Google 翻译
      2. [Google Cloud Translate API](https://cloud.google.com/translate)
+        1. V2版
+        2. V3版
      3. Microsoft Translator
         1. [国际版](https://azure.microsoft.com/zh-cn/services/cognitive-services/translator/)
         2. [中国版](https://www.azure.cn)
-     4. [DeepL Free/Pro](https://www.deepl.com/pro-api)
+        3. [美国政府版](https://azure.microsoft.com/zh-cn/explore/global-infrastructure/government)
+        4. Edge Translator
+     4. DeepL
+        1. Free
+        2. [Pro](https://www.deepl.com/pro-api)
   5. 双语外挂字幕
   6. 中文，英文，西班牙文自动回退
      * `中文（自动）`回退顺序为`中文（简体）`-`中文（繁體）`-`中文（香港）/粤语（廣東話）`
