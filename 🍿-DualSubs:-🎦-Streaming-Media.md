@@ -86,7 +86,7 @@
       * 🆕点击一键安装(Shadowrocket): [DualSubs.Apple.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/DualSubs/raw/main/sgmodule/DualSubs.Apple.sgmodule "🍿 DualSubs: TV & Fitness")
       * `模块`链接: [DualSubs.Apple.sgmodule](../raw/main/sgmodule/DualSubs.Apple.sgmodule "🍿 DualSubs: TV & Fitness")
     * Stash:
-      * 🆕点击一键安装: [DualSubs.Apple.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/plugin/DualSubs.Apple.stoverride "🍿 DualSubs: TV & Fitness")
+      * 🆕点击一键安装: [DualSubs.Apple.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/stoverride/DualSubs.Apple.stoverride "🍿 DualSubs: TV & Fitness")
       * `覆写`链接: [DualSubs.Apple.stoverride](../raw/main/stoverride/DualSubs.Apple.stoverride "🍿 DualSubs: TV & Fitness")
 
 ## 更新日志
