@@ -62,6 +62,7 @@
   * 因iOS16.4起`MitM`政策变更，TV及Fitness平台，需要配合[` iRingo: 📺 TV app`](https://github.com/VirgilClyne/iRingo/wiki/📺-TV)恢复支持
   * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs: ▶ YouTube`](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube)
   * 本模块不包含Netflix平台支持，如需要请单独下载[`🍿 DualSubs: 🇳 Netflix`](../../Netflix/wiki/🍿-DualSubs:-🇳-Netflix)
+  * 本模块不包含Spotify平台支持，如需要请单独下载[`🍿 DualSubs: 🎵 Spotify `](../../Spotify/wiki/🍿-DualSubs:-🎵-Spotify)
   * `🍿 DualSubs: 🎦 Universal`
     * Loon:
       * 🆕点击一键安装: [DualSubs.Universal.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.plugin "🍿 DualSubs: 🎦 Universal") 
