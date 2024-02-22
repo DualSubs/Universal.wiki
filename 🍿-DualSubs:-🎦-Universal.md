@@ -57,7 +57,7 @@
       5. (可选)在`DualSubs: Advanced Options`中配置高级设置
 
 ## 安装链接
-### 🆕V1.1版
+### 🆕V1.3版
   * 因v0.8版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](./wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * 因iOS16.4起`MitM`政策变更，TV及Fitness平台，需要配合[` iRingo: 📺 TV app`](https://github.com/VirgilClyne/iRingo/wiki/📺-TV)恢复支持
   * 本模块不包含YouTube平台支持，如需要请单独下载[`🍿 DualSubs: ▶ YouTube`](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube)
