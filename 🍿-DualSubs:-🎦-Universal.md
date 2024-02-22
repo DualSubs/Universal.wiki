@@ -76,6 +76,8 @@
     * Stash:
       * 🆕点击一键安装: [DualSubs.Universal.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/modules/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
       * `覆写`链接: [DualSubs.Universal.stoverride](../raw/main/modules/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
+    * Egern:
+      * `模块`链接: [DualSubs.Universal.yaml](../raw/main/modules/DualSubs.Universal.yaml "🍿 DualSubs: 🎦 Universal")
 ### V0.7版
   * 已替代`🍿 DualSubs: 🎦 Streaming Media`
     * 详见: [🍿 DualSubs: 🎦 Streaming Media](./🍿-DualSubs:-🎦-Streaming-Media)
