@@ -28,9 +28,9 @@
     * 完整版: [DualSubs.BoxJs.json](../../BoxJs/raw/main/DualSubs.BoxJs.json "🍿️ DualSubs")
 ## 旧版(v0.1.x~v0.7.x)
   * 方法一: 🆕点击一键订阅(推荐，安装`BoxJs`后点击导入)
-    * 完整版: [🍿️ DualSubs Legacy](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FDualSubs%2FBoxJs%2Fraw%2Fmain%2FDualSubs.Legacy.boxjs.json "🍿️ DualSubs Legacy")
-    * 仅`YouTube`配置面板: [🍿️ DualSubs: ▶ YouTube](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FDualSubs%2FBoxJs%2Fraw%2Fmain%2FDualSubs.YouTube.boxjs.json "🍿️ DualSubs: ▶ YouTube")
+    * 完整版: [🍿️ DualSubs Legacy](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FDualSubs%2FBoxJs%2Fraw%2Fmain%2Farchive%2FDualSubs.Legacy.boxjs.json "🍿️ DualSubs Legacy")
+    * 仅`YouTube`配置面板: [🍿️ DualSubs: ▶ YouTube](http://boxjs.com/#/sub/add/https%3A%2F%2Fgithub.com%2FDualSubs%2FBoxJs%2Fraw%2Fmain%2Farchive%2FDualSubs.YouTube.boxjs.json "🍿️ DualSubs: ▶ YouTube")
   * 方法二: 复制粘贴导入(传统，安装`BoxJs`后复制导入)
     * 浏览器访问[BoxJs.com](http://boxjs.com)，在[`订阅`](http://boxjs.com/#/sub)页面点击`+`复制粘贴添加本项目订阅链接
-    * 完整版: [DualSubs.boxjs.json](../../BoxJs/raw/main/DualSubs.Legacy.boxjs.json "🍿️ DualSubs")
-    * 仅`YouTube`配置面板: [DualSubs.YouTube.boxjs.json](../../BoxJs/raw/main/DualSubs.YouTube.boxjs.json "🍿️ DualSubs: ▶ YouTube")
+    * 完整版: [DualSubs.boxjs.json](../../BoxJs/raw/main/archive/DualSubs.Legacy.boxjs.json "🍿️ DualSubs")
+    * 仅`YouTube`配置面板: [DualSubs.YouTube.boxjs.json](../../BoxJs/raw/main/archive/DualSubs.YouTube.boxjs.json "🍿️ DualSubs: ▶ YouTube")
