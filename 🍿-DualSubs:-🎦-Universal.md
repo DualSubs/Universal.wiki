@@ -72,7 +72,7 @@
       * `重写`链接: [DualSubs.Universal.snippet](../raw/main/modules/DualSubs.Universal.snippet "🍿 DualSubs: 🎦 Universal")
     * Surge(Shadowrocket):
       * 🆕点击一键安装(Shadowrocket): [DualSubs.Universal.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
-    * 🆕点击一键安装(Surge): [DualSubs.Universal.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
+      * 🆕点击一键安装(Surge): [DualSubs.Universal.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/Universal/raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
       * `模块`链接: [DualSubs.Universal.sgmodule](../raw/main/modules/DualSubs.Universal.sgmodule "🍿 DualSubs: 🎦 Universal")
     * Stash:
       * 🆕点击一键安装: [DualSubs.Universal.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/modules/DualSubs.Universal.stoverride "🍿 DualSubs: 🎦 Universal")
